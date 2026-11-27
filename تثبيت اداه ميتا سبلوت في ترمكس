@@ -1,0 +1,14 @@
+# 1. تحديث مستودعات وحزم Termux الأساسية
+pkg update && pkg upgrade -y
+
+# 2. تثبيت الأدوات اللازمة للتحميل وفك الضغط والاتصال
+pkg install wget curl openssh git -y
+
+# 3. تحميل سكربت تثبيت Metasploit المخصص لبيئة Termux
+wget https://raw.githubusercontent.com/gushmazuko/metasploit_in_termux/master/metasploit.sh
+
+# 4. إعطاء صلاحية التنفيذ للسكربت
+chmod +x metasploit.sh
+
+# 5. تشغيل السكربت لبدء تحميل وتثبيت الأداة (قد يستغرق 15 إلى 30 دقيقة)
+./metasploit.sh
